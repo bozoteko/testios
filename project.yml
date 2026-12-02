@@ -1,0 +1,30 @@
+name: Roadmates
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Roadmates:
+    type: application
+    platform: iOS
+    sources: [Roadmates]
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: Roadmates
+        UILaunchScreen: {}
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: false }
+        UIBackgroundModes: [location]
+        NSLocationWhenInUseUsageDescription: Roadmates shows you and your friends on the map.
+        NSLocationAlwaysAndWhenInUseUsageDescription: Roadmates records drives and shares your location with your convoy while you drive, even when the app is closed.
+        NSMotionUsageDescription: Roadmates uses Motion & Fitness to detect when you start and finish driving, so you never have to press Start.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.roadmates
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""   # put your Apple Team ID here
